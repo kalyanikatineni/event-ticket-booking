@@ -1,0 +1,172 @@
+# Event Ticket Booking System
+
+A full-stack web application that allows users to explore events, book tickets, manage bookings, and cancel reservations. Administrators can create, update, and delete events.
+
+## Tech Stack
+
+**Frontend**
+- React
+- Vite
+- HTML
+- CSS
+- JavaScript
+
+**Backend**
+- Node.js
+- Express.js
+- SQLite
+- JWT Authentication
+- bcryptjs
+
+**Testing**
+- Jest
+- Supertest
+
+## Features
+
+### User
+- User registration and login.
+- Secure password hashing.
+- JWT-based authentication.
+- Browse and search events.
+- Book event tickets.
+- View personal bookings.
+- Cancel bookings.
+- Available seats are restored after cancellation.
+
+### Admin
+- Admin-only access.
+- Create events.
+- Update events.
+- Delete events.
+- Manage event details and seat availability.
+
+## Project Structure
+
+```text
+event-ticket-booking/
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   └── services/
+│   ├── tests/
+│   ├── server.js
+│   ├── index.js
+│   └── package.json
+├── frontend/
+│   ├── src/
+│   └── package.json
+├── .gitignore
+└── README.md
+```
+
+## Installation and Setup
+
+### Prerequisites
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
+cd event-ticket-booking
+```
+
+### 2. Setup Backend
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend folder:
+
+```env
+JWT_SECRET=replace-with-a-long-random-secret
+```
+
+Initialize the database:
+
+```bash
+node src/config/initDatabase.js
+```
+
+Start the backend:
+
+```bash
+node index.js
+```
+
+Backend runs at `http://localhost:5000`.
+
+### 3. Setup Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs at `http://localhost:5173`.
+
+## Running Tests
+
+From the backend folder:
+
+```bash
+npx jest --runInBand
+```
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/register` | Register a user |
+| POST | `/api/auth/login` | Login |
+| GET | `/api/events` | List and search events |
+| POST | `/api/events` | Create an event (Admin) |
+| PUT | `/api/events/:id` | Update an event (Admin) |
+| DELETE | `/api/events/:id` | Delete an event (Admin) |
+| POST | `/api/bookings` | Book tickets |
+| GET | `/api/bookings/my` | View own bookings |
+| DELETE | `/api/bookings/:bookingId` | Cancel a booking |
+
+## Test Results
+
+Backend automated tests:
+
+- Test Suites: 4 passed
+- Tests: 25 passed
+- Snapshots: 0
+
+## My AI Usage
+
+AI tools were used as development assistants during this project.
+
+They helped with:
+- Understanding requirements and breaking them into tasks.
+- Discussing test cases and TDD implementation.
+- Debugging errors.
+- Reviewing implementation and improving code structure.
+- Preparing project documentation.
+
+All generated suggestions were reviewed, tested, and adapted during development. The developer remains responsible for the final implementation.
+
+## Future Improvements
+
+- Add payment gateway integration.
+- Add email booking confirmations.
+- Add event filtering and pagination.
+- Improve deployment and production security.
+
+## Author
+
+Developed as a full-stack Event Ticket Booking System project.
