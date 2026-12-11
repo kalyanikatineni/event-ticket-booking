@@ -54,6 +54,7 @@ event-ticket-booking/
 │   │   ├── routes/
 │   │   └── services/
 │   ├── tests/
+│   ├── createAdmin.js
 │   ├── server.js
 │   ├── index.js
 │   └── package.json
@@ -87,19 +88,36 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder:
+Create a `.env` file inside the backend folder with the following configuration:
 
 ```env
 JWT_SECRET=replace-with-a-long-random-secret
+ADMIN_NAME=Admin User
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=choose-a-strong-password
 ```
 
-Initialize the database:
+Replace the example JWT secret and admin password with your own secure values. Never commit the `.env` file to GitHub.
+
+### 3. Initialize the Database
+
+From the backend folder, run:
 
 ```bash
 node src/config/initDatabase.js
 ```
 
-Start the backend:
+### 4. Create the Admin Account
+
+From the backend folder, run:
+
+```bash
+node createAdmin.js
+```
+
+The admin account will be created using the credentials configured in the `.env` file.
+
+### 5. Start the Backend
 
 ```bash
 node index.js
@@ -109,9 +127,9 @@ Backend runs at:
 
 `http://localhost:5000`
 
-### 3. Setup Frontend
+### 6. Setup Frontend
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd frontend
