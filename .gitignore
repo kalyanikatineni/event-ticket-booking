@@ -20,7 +20,7 @@ coverage/
 *.log
 
 # Local admin credentials script
-backend/createAdmin.js
+
 
 # Editor files
 .vscode/

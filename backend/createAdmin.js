@@ -1,10 +1,16 @@
+require("dotenv").config({ path: require("path").join(__dirname, ".env") });
 
 const bcrypt = require("bcryptjs");
 const db = require("./src/config/database");
 
-const name = "Admin User";
-const email = "admin@example.com";
-const password = "Admin12345";
+const name = process.env.ADMIN_NAME || "Admin User";
+const email = process.env.ADMIN_EMAIL;
+const password = process.env.ADMIN_PASSWORD;
+
+if (!email || !password) {
+  console.error("Please set ADMIN_EMAIL and ADMIN_PASSWORD in your .env file.");
+  process.exit(1);
+}
 
 try {
   const hashedPassword = bcrypt.hashSync(password, 10);
@@ -28,8 +34,7 @@ try {
 
   console.log("Admin account created successfully!");
   console.log("Email:", email);
-  console.log("Password:", password);
-
 } catch (error) {
   console.error("Failed to create admin:", error.message);
+  process.exitCode = 1;
 }
