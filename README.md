@@ -4,27 +4,27 @@ A full-stack web application that allows users to explore events, book tickets, 
 
 ## Tech Stack
 
-**Frontend**
+### Frontend
 - React
 - Vite
 - HTML
 - CSS
 - JavaScript
 
-**Backend**
+### Backend
 - Node.js
 - Express.js
 - SQLite
 - JWT Authentication
 - bcryptjs
 
-**Testing**
+### Testing
 - Jest
 - Supertest
 
 ## Features
 
-### User
+### User Features
 - User registration and login.
 - Secure password hashing.
 - JWT-based authentication.
@@ -34,7 +34,7 @@ A full-stack web application that allows users to explore events, book tickets, 
 - Cancel bookings.
 - Available seats are restored after cancellation.
 
-### Admin
+### Admin Features
 - Admin-only access.
 - Create events.
 - Update events.
@@ -60,6 +60,8 @@ event-ticket-booking/
 ├── frontend/
 │   ├── src/
 │   └── package.json
+├── docs/
+│   └── TEST_REPORT.md
 ├── .gitignore
 └── README.md
 ```
@@ -71,10 +73,10 @@ event-ticket-booking/
 - npm
 - Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/kalyanikatineni/event-ticket-booking.git
 cd event-ticket-booking
 ```
 
@@ -103,7 +105,9 @@ Start the backend:
 node index.js
 ```
 
-Backend runs at `http://localhost:5000`.
+Backend runs at:
+
+`http://localhost:5000`
 
 ### 3. Setup Frontend
 
@@ -115,11 +119,13 @@ npm install
 npm run dev
 ```
 
-Frontend runs at `http://localhost:5173`.
+Frontend runs at:
+
+`http://localhost:5173`
 
 ## Running Tests
 
-From the backend folder:
+From the backend folder, run:
 
 ```bash
 npx jest --runInBand
@@ -146,6 +152,8 @@ Backend automated tests:
 - Test Suites: 4 passed
 - Tests: 25 passed
 - Snapshots: 0
+
+For more details, see [Test Report](docs/TEST_REPORT.md).
 
 ## My AI Usage
 
