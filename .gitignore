@@ -1,0 +1,26 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite database
+backend/events.db
+backend/events.db-shm
+backend/events.db-wal
+
+# Build and coverage
+frontend/dist/
+coverage/
+
+# Logs
+*.log
+
+# Local admin credentials script
+backend/createAdmin.js
+
+# Editor files
+.vscode/
