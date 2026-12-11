@@ -1,5 +1,5 @@
 # Event Ticket Booking System
-
+![Backend Tests](https://github.com/kalyanikatineni/event-ticket-booking/actions/workflows/backend-tests.yml/badge.svg)
 A full-stack web application that allows users to explore events, book tickets, manage bookings, and cancel reservations. Administrators can create, update, and delete events.
 
 ## Tech Stack
